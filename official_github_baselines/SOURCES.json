@@ -1,0 +1,29 @@
+{
+  "PDAS_Official": {
+    "repo": "https://github.com/00helloworld/PDAS",
+    "commit_sha": "b259a1ec5fea574f041aa5e828f56f1c8c3a7dc4",
+    "repo_path": "Short-Video-Streaming-Challenge/solution.py",
+    "raw_url": "https://raw.githubusercontent.com/00helloworld/PDAS/b259a1ec5fea574f041aa5e828f56f1c8c3a7dc4/Short-Video-Streaming-Challenge/solution.py",
+    "local_path": "pdas_official/solution.py",
+    "bytes": 11688,
+    "sha256": "053ed9b40c2aded90794e0557ad1a4d5c27a645090f5504846dcfc3cbace0d9a"
+  },
+  "ACMMM_NoSave_MPC_Official": {
+    "repo": "https://github.com/AItransCompetition/Short-Video-Streaming-Challenge",
+    "commit_sha": "2fba2586c8b0dbfbdfe923828cc27abb22051b21",
+    "repo_path": "baseline/no_save.py",
+    "raw_url": "https://raw.githubusercontent.com/AItransCompetition/Short-Video-Streaming-Challenge/2fba2586c8b0dbfbdfe923828cc27abb22051b21/baseline/no_save.py",
+    "local_path": "acmmm_official/no_save.py",
+    "bytes": 6344,
+    "sha256": "578ee92e48c64d1ccf969049e66721af8636132820670d515f12b1276f633e11"
+  },
+  "ACMMM_MPC_Module_Official": {
+    "repo": "https://github.com/AItransCompetition/Short-Video-Streaming-Challenge",
+    "commit_sha": "2fba2586c8",
+    "repo_path": "simulator/mpc_module.py",
+    "raw_url": "https://raw.githubusercontent.com/AItransCompetition/Short-Video-Streaming-Challenge/2fba2586c8/simulator/mpc_module.py",
+    "local_path": "acmmm_official/mpc_module.py",
+    "bytes": 5402,
+    "sha256": "d9c380e1e553dba8ea51198697b30380a12ffb6b11b3cef550d980159f70f788"
+  }
+}

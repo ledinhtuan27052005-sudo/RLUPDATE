@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "algorithm": "K15Unified",
+  "public_mode_switch": false,
+  "created_at_utc": "2026-12-20T22:16:29.377646+00:00",
+  "files": {
+    "model.npz": "58267e583e15aac11ca7fc1b2f74b2f8b77c47b6cdaabeebdbd5d1d22fb1847e",
+    "catalog.json": "60be9527c8bab4be4966aea1143176158c5efbe6191ad15697b67063d27a5bdf",
+    "planner.json": "a1a0d0250ed59beaa4deb3f736e73da0e949ed1148f296fd13acf9182d79e532",
+    "policy.json": "734d1212df16816e1d56ea4abfb9223bf25c4f0af92b078e1280a0ff625700ed"
+  },
+  "provenance": {
+    "model": "native canonical hazard",
+    "selection": "maximum validation Score, locked before temporal test",
+    "locked_at_utc": "2026-12-20T13:26:02.564537+00:00",
+    "validation_sha256": "c3e55d62df09d2e42e7781bc47e4903c4902443bd0775f26b4dc08b5f673c780",
+    "source_lock_sha256": "30204fa6a7b860ca9ae16cf6e6eaf5582916af8058ada38d7be1306685dd1241",
+    "single_quality_scheduler": {
+      "version": "P0-P4",
+      "profile": "balanced",
+      "validation_score": -14.640691537499995,
+      "validation_sha256": "ae1fbc268f1e8f08fd5e79eaebb54b1bd00503f4df8a83827b5950a2c8cc178d"
+    }
+  },
+  "measured_results": {
+    "T_macro_score": 5.1084415935000145,
+    "new_temporal_macro_score": 4.70431252876108,
+    "scope": "Prior native policy measurements before P0-P4; current release measurements are in the locked study results",
+    "tradeoff": "lower QoE than legacy warm; no +1 Score guarantee"
+  },
+  "behavior": "population prediction with no/insufficient history or unknown metadata, then causal residual personalization; no separate cold mode"
+}

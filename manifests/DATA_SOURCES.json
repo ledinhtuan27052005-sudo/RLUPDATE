@@ -1,0 +1,84 @@
+{
+  "package_name": "RLUPDATE_Datasets_GitHub",
+  "description": "Consolidated benchmark datasets, network traces, and official GitHub baseline sources actually executed in the RLUPDATE short-form video streaming evaluation suite.",
+  "sha256_verified_files": 2126,
+  "counts": {
+    "network_traces_total": 193,
+    "network_traces_acmmm": 80,
+    "network_traces_ucc5g": 83,
+    "network_traces_stress_drop": 30,
+    "videos_total": 320,
+    "videos_kuairec_base": 300,
+    "videos_vbrspike": 20,
+    "user_ret_curves": 320,
+    "supplemental_450_ladders": 320,
+    "canonical_suites": 8
+  },
+  "external_public_sources": [
+    {
+      "name": "KuaiRec",
+      "category": "User watch histories, video catalog & retention curves",
+      "url": "https://github.com/chongminggao/KuaiRec",
+      "homepage": "https://kuairec.com/",
+      "doi": "10.1145/3511808.3557220",
+      "location_in_repo": "canonical/data/short_video_size/kr_*, canonical/data/user_ret/kr_*, canonical/data/episodes.jsonl, temporal/",
+      "summary": "300 KuaiRec-derived base videos (kr_*), user watch histories, and empirical retention curves."
+    },
+    {
+      "name": "ACM MM 2022 Short-Video Streaming Challenge",
+      "category": "Network traces, VBR video ladders & NoSave-MPC baseline",
+      "url": "https://github.com/AItransCompetition/Short-Video-Streaming-Challenge",
+      "commit": "2fba2586c8b0dbfbdfe923828cc27abb22051b21",
+      "location_in_repo": "canonical/data/network_traces/standard/*/sv_* & official_github_baselines/acmmm_official/",
+      "summary": "80 bandwidth traces (sv_high, sv_medium, sv_low, sv_mixed), 4-rung VBR chunk sizes, and official MPC baseline code."
+    },
+    {
+      "name": "UCC 5G Network Traces (Raca et al., MMSys 2020)",
+      "category": "Real-world 5G mobile throughput traces",
+      "doi": "10.1145/3339825.3394938",
+      "location_in_repo": "canonical/data/network_traces/standard/*/ucc5g_*",
+      "summary": "83 real 5G network traces (ucc5g_000 through ucc5g_082)."
+    },
+    {
+      "name": "PDAS Official Implementation (ACM MM 2022)",
+      "category": "Official baseline code",
+      "url": "https://github.com/00helloworld/PDAS",
+      "commit": "b259a1ec5fea574f041aa5e828f56f1c8c3a7dc4",
+      "doi": "10.1145/3503161.3551571",
+      "location_in_repo": "official_github_baselines/pdas_official/",
+      "summary": "Official PDAS short-video preloading & ABR baseline implementation."
+    }
+  ],
+  "constructed_benchmark_artifacts": [
+    {
+      "name": "Canonical T1-T8 Benchmark Suite",
+      "location_in_repo": "canonical/data/suites/ & canonical/data/episodes.jsonl",
+      "suites": [
+        "T1_primary_abr.jsonl",
+        "T2_fixed_bitrate.jsonl",
+        "T3_cold_to_warm_lifecycle.jsonl",
+        "T4_personalization_causality.jsonl",
+        "T5_user_archetypes.jsonl",
+        "T6_network_stress.jsonl",
+        "T7_drift_and_long_feed.jsonl",
+        "T8_robustness_deployment.jsonl"
+      ],
+      "summary": "8 evaluation suites (T1-T8, 2,400 episodes each; 144,000 total evaluations across baselines)."
+    },
+    {
+      "name": "Strict Unseen Temporal Split",
+      "location_in_repo": "temporal/validation_episodes.jsonl & temporal/test_episodes.jsonl",
+      "summary": "Zero user overlap with training/calibration (validation: 64 users / 512 episodes; test: 226 users / 1,808 episodes)."
+    },
+    {
+      "name": "VBR-Spike Video Variants & Supplemental 450 kbps Ladder",
+      "location_in_repo": "canonical/data/short_video_size/*_vbrspike & canonical/supplemental_450/",
+      "summary": "20 synthetic VBR-spike variants plus 320 supplemental 450 kbps chunk-size ladders."
+    },
+    {
+      "name": "Sudden-Drop Network Stress Traces",
+      "location_in_repo": "canonical/data/network_traces/stress/drop/drop_*",
+      "summary": "30 synthetic sudden-bandwidth-drop traces (drop_000 through drop_029)."
+    }
+  ]
+}
